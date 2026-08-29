@@ -113,11 +113,11 @@ export default function NavbarActions({ variant = "default" }: NavbarActionsProp
           <UserIcon className="h-4 w-4" />
           {name}
         </span>
-        <Link href="/attacks" className="btn-primary text-sm !px-5 !py-2.5">
-          Scenarios
+        <Link href="/scanner" className="btn-primary text-sm !px-5 !py-2.5">
+          Scan Website
         </Link>
-        <Link href="/training/history" className="btn-ghost hidden text-sm sm:inline-flex">
-          History
+        <Link href="/attacks" className="btn-ghost hidden text-sm sm:inline-flex">
+          Scenarios
         </Link>
         {renderThemeToggle()}
         <button

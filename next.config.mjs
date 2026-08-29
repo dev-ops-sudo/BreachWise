@@ -1,11 +1,11 @@
-import type { NextConfig } from "next";
-import path from "path";
-import { fileURLToPath } from "url";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const currentDirectory = path.dirname(fileURLToPath(import.meta.url));
 
-const nextConfig: NextConfig = {
-  outputFileTracingRoot: path.join(__dirname),
+/** @type {import("next").NextConfig} */
+const nextConfig = {
+  outputFileTracingRoot: currentDirectory,
   async rewrites() {
     // Local Express backend is dev-only. Production uses Next.js API routes on Vercel.
     if (process.env.NODE_ENV !== "development") {

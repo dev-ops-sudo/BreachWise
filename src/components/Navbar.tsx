@@ -56,6 +56,9 @@ export default function Navbar({ variant = "default", isHomepage = false }: Navb
             <Link href="/#how-it-works" className="btn-ghost">
               How It Works
             </Link>
+            <Link href="/scanner" className="btn-ghost">
+              Website Scanner
+            </Link>
             <Link href="/attacks" className="btn-ghost">
               Scenarios
             </Link>

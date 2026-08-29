@@ -15,9 +15,12 @@ export default function Footer() {
             </span>
           </div>
           <p className="text-sm text-slate-500">
-            Train smarter. Respond faster. Rank higher.
+            Find exposure. Fix confidently. Practise the response.
           </p>
           <div className="flex gap-6 text-sm text-slate-500">
+            <Link href="/scanner" className="hover:text-brand-600 transition-colors">
+              Scanner
+            </Link>
             <Link href="/attacks" className="hover:text-brand-600 transition-colors">
               Scenarios
             </Link>
@@ -27,7 +30,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-slate-100 pt-6 text-center text-xs text-slate-400">
-          © {new Date().getFullYear()} BreachWise. Cybersecurity training simulator.
+          © {new Date().getFullYear()} BreachWise. Defensive security assessment and training.
         </div>
       </div>
     </footer>

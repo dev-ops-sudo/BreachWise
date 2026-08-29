@@ -9,9 +9,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "BreachWise — Cybersecurity Training Simulator",
+  title: "BreachWise — Website Security Scanner & Training",
   description:
-    "Train in realistic cyber attack scenarios, get ranked on your response, and resume exactly where you left off.",
+    "Run safe website security assessments, understand evidence-backed fixes, and practise incident response scenarios.",
 };
 
 export default function RootLayout({
